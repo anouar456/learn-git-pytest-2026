@@ -16,7 +16,8 @@ def add(a: Number, b: Number) -> Number:
     Returns:
         The sum of a and b
     """
-    # TODO: Implement this function
+    # TODO: Implement this fonction
+    return a+b
     pass
 
 
